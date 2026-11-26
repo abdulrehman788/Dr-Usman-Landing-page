@@ -275,10 +275,10 @@ body::after {
 }
 
 .btn__number {
-  font-size: 0.84rem;
+  font-size: 1rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
 }
 
 .btn--website .btn__icon {
